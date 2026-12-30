@@ -42,7 +42,7 @@ This environment will continue to evolve through projects exploring:
 Each major project will be documented in a separate repository.
 
 ## Documentation
-(https://github.com/Daniel-Cloud-Tech/windows-hybrid-homelab/blob/main/docs/implementation.md)
+[Implementation documentation](https://github.com/Daniel-Cloud-Tech/windows-hybrid-homelab/blob/main/docs/implementation.md)
 
-(https://github.com/Daniel-Cloud-Tech/windows-hybrid-homelab/blob/main/docs/validation.md)
+[Validation documentation](https://github.com/Daniel-Cloud-Tech/windows-hybrid-homelab/blob/main/docs/validation.md)
 
