@@ -20,7 +20,7 @@ This hybrid environment provides the foundation for future projects focused on n
 ## Architecture
 The environment consists of an on-premises Windows Active Directory domain hosted on Hyper-V, integrated with Microsoft Entra ID for hybrid identity management.
 
-diagrams/architecture.png
+![Alt text](./diagrams/architecture.png)
 
 ## Implementation
 - Deployed virtual infrastructure using Hyper-V.
