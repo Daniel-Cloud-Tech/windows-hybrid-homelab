@@ -42,4 +42,7 @@ This environment will continue to evolve through projects exploring:
 Each major project will be documented in a separate repository.
 
 ## Documentation
-Supporting architecture diagrams, screenshots and configuration notes will be added as the environment develops.
+[Implementation documentation]([docs/implementation.md])
+
+[Validation Documenation]([docs/validation.md])
+
