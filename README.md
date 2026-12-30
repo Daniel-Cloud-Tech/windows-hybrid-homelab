@@ -1,4 +1,4 @@
-{`# Windows Hybrid Infrastructure Home Lab
+# Windows Hybrid Infrastructure Home Lab
 
 ## Overview
 This home lab is a practical learning environment designed to develop my skills in designing, deploying and securing IT infrastructure.
@@ -42,4 +42,4 @@ This environment will continue to evolve through projects exploring:
 Each major project will be documented in a separate repository.
 
 ## Documentation
-Supporting architecture diagrams, screenshots and configuration notes will be added as the environment develops.`}
+Supporting architecture diagrams, screenshots and configuration notes will be added as the environment develops.
